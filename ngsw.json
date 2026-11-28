@@ -1,7 +1,7 @@
 {
   "configVersion": 1,
-  "timestamp": 1795876999033,
-  "index": "C:/Program Files/Git/DragonBall/index.html",
+  "timestamp": 1795878543886,
+  "index": "/DragonBall/index.html",
   "assetGroups": [
     {
       "name": "app",
@@ -11,11 +11,11 @@
         "ignoreVary": true
       },
       "urls": [
-        "C:/Program Files/Git/DragonBall/favicon.ico",
-        "C:/Program Files/Git/DragonBall/index.html",
-        "C:/Program Files/Git/DragonBall/main-CXTY45N5.js",
-        "C:/Program Files/Git/DragonBall/manifest.webmanifest",
-        "C:/Program Files/Git/DragonBall/styles-CW2HWMBW.css"
+        "/DragonBall/favicon.ico",
+        "/DragonBall/index.html",
+        "/DragonBall/main-CXTY45N5.js",
+        "/DragonBall/manifest.webmanifest",
+        "/DragonBall/styles-CW2HWMBW.css"
       ],
       "patterns": []
     },
@@ -27,18 +27,18 @@
         "ignoreVary": true
       },
       "urls": [
-        "C:/Program Files/Git/DragonBall/icons/apple-touch-icon.png",
-        "C:/Program Files/Git/DragonBall/icons/icon-128x128.png",
-        "C:/Program Files/Git/DragonBall/icons/icon-144x144.png",
-        "C:/Program Files/Git/DragonBall/icons/icon-152x152.png",
-        "C:/Program Files/Git/DragonBall/icons/icon-192x192.png",
-        "C:/Program Files/Git/DragonBall/icons/icon-384x384.png",
-        "C:/Program Files/Git/DragonBall/icons/icon-512x512.png",
-        "C:/Program Files/Git/DragonBall/icons/icon-72x72.png",
-        "C:/Program Files/Git/DragonBall/icons/icon-96x96.png",
-        "C:/Program Files/Git/DragonBall/icons/maskable-192x192.png",
-        "C:/Program Files/Git/DragonBall/icons/maskable-512x512.png",
-        "C:/Program Files/Git/DragonBall/logo.webp"
+        "/DragonBall/icons/apple-touch-icon.png",
+        "/DragonBall/icons/icon-128x128.png",
+        "/DragonBall/icons/icon-144x144.png",
+        "/DragonBall/icons/icon-152x152.png",
+        "/DragonBall/icons/icon-192x192.png",
+        "/DragonBall/icons/icon-384x384.png",
+        "/DragonBall/icons/icon-512x512.png",
+        "/DragonBall/icons/icon-72x72.png",
+        "/DragonBall/icons/icon-96x96.png",
+        "/DragonBall/icons/maskable-192x192.png",
+        "/DragonBall/icons/maskable-512x512.png",
+        "/DragonBall/logo.webp"
       ],
       "patterns": []
     }
@@ -74,23 +74,23 @@
     }
   ],
   "hashTable": {
-    "C:/Program Files/Git/DragonBall/favicon.ico": "2705b7d1572af79caa7a4dd0999fcc917b912dc4",
-    "C:/Program Files/Git/DragonBall/icons/apple-touch-icon.png": "d56e49decc2744e73564f17a8c6143c568b51294",
-    "C:/Program Files/Git/DragonBall/icons/icon-128x128.png": "c638e3f4079e92a332faf15d44f1d4ce3a53f13d",
-    "C:/Program Files/Git/DragonBall/icons/icon-144x144.png": "95cfaff22ca0ff3adac18d0fefa362d617b3184b",
-    "C:/Program Files/Git/DragonBall/icons/icon-152x152.png": "fe4fd7cd5d32cd9dea524beee18ef4c626c2319c",
-    "C:/Program Files/Git/DragonBall/icons/icon-192x192.png": "1c9f5288af176c34bbda6cf1148f8ba900e41556",
-    "C:/Program Files/Git/DragonBall/icons/icon-384x384.png": "44230be316755f4fa018b3341dae33cbf736f01d",
-    "C:/Program Files/Git/DragonBall/icons/icon-512x512.png": "249660e315bb88c18187e4caceca1fbc998bd519",
-    "C:/Program Files/Git/DragonBall/icons/icon-72x72.png": "b231ed72fd6e2bb22fe9f60ede9b64705fe1e526",
-    "C:/Program Files/Git/DragonBall/icons/icon-96x96.png": "39a5415ab9e3ee8c6fcde215723240d7071f4bc1",
-    "C:/Program Files/Git/DragonBall/icons/maskable-192x192.png": "175bdf225e554977078df7178d1b8edc2351ffec",
-    "C:/Program Files/Git/DragonBall/icons/maskable-512x512.png": "bf848c69a513aceb15ae61d9c2e49127a6bde956",
-    "C:/Program Files/Git/DragonBall/index.html": "1823091eba5ce5fe43b0d8e482e2175508de9eeb",
-    "C:/Program Files/Git/DragonBall/logo.webp": "ca1ca0d7f1f37970e9d0588538d3dc9bc7bb24af",
-    "C:/Program Files/Git/DragonBall/main-CXTY45N5.js": "b02a5ce6658ef60ae6bcacf780ea0bfbbbad73fc",
-    "C:/Program Files/Git/DragonBall/manifest.webmanifest": "25b13cf27a4bef2228c19ea810ba19416c7669af",
-    "C:/Program Files/Git/DragonBall/styles-CW2HWMBW.css": "311f5364836a4da7c594ebf6a816247085f7861e"
+    "/DragonBall/favicon.ico": "2705b7d1572af79caa7a4dd0999fcc917b912dc4",
+    "/DragonBall/icons/apple-touch-icon.png": "d56e49decc2744e73564f17a8c6143c568b51294",
+    "/DragonBall/icons/icon-128x128.png": "c638e3f4079e92a332faf15d44f1d4ce3a53f13d",
+    "/DragonBall/icons/icon-144x144.png": "95cfaff22ca0ff3adac18d0fefa362d617b3184b",
+    "/DragonBall/icons/icon-152x152.png": "fe4fd7cd5d32cd9dea524beee18ef4c626c2319c",
+    "/DragonBall/icons/icon-192x192.png": "1c9f5288af176c34bbda6cf1148f8ba900e41556",
+    "/DragonBall/icons/icon-384x384.png": "44230be316755f4fa018b3341dae33cbf736f01d",
+    "/DragonBall/icons/icon-512x512.png": "249660e315bb88c18187e4caceca1fbc998bd519",
+    "/DragonBall/icons/icon-72x72.png": "b231ed72fd6e2bb22fe9f60ede9b64705fe1e526",
+    "/DragonBall/icons/icon-96x96.png": "39a5415ab9e3ee8c6fcde215723240d7071f4bc1",
+    "/DragonBall/icons/maskable-192x192.png": "175bdf225e554977078df7178d1b8edc2351ffec",
+    "/DragonBall/icons/maskable-512x512.png": "bf848c69a513aceb15ae61d9c2e49127a6bde956",
+    "/DragonBall/index.html": "65a54930b6d689865258369b38bb5be12eedc4b0",
+    "/DragonBall/logo.webp": "ca1ca0d7f1f37970e9d0588538d3dc9bc7bb24af",
+    "/DragonBall/main-CXTY45N5.js": "b02a5ce6658ef60ae6bcacf780ea0bfbbbad73fc",
+    "/DragonBall/manifest.webmanifest": "25b13cf27a4bef2228c19ea810ba19416c7669af",
+    "/DragonBall/styles-CW2HWMBW.css": "311f5364836a4da7c594ebf6a816247085f7861e"
   },
   "navigationUrls": [
     {
