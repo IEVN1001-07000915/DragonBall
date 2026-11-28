@@ -1,0 +1,30 @@
+<div class="overlay" (click)="closed.emit()">
+  <section class="modal" (click)="$event.stopPropagation()" role="dialog" aria-modal="true">
+    <button class="close" (click)="closed.emit()" aria-label="Cerrar">×</button>
+    <div class="head">
+      <img [src]="character().image" [alt]="character().name" />
+      <div>
+        <h2>{{ character().name }}</h2>
+        <p><strong>Raza:</strong> {{ character().race }} · <strong>Género:</strong> {{ character().gender }}</p>
+        <p><strong>Afiliación:</strong> {{ character().affiliation }}</p>
+        <p><strong>Ki:</strong> {{ character().ki }}</p>
+        <p><strong>Ki máximo:</strong> {{ character().maxKi }}</p>
+        @if (character().originPlanet; as planet) {
+          <p><strong>Planeta de origen:</strong> {{ planet.name }}{{ planet.isDestroyed ? ' (destruido)' : '' }}</p>
+        }
+      </div>
+    </div>
+    <p class="desc">{{ character().description }}</p>
+    @if (character().transformations?.length) {
+      <h3>Transformaciones</h3>
+      <div class="trans">
+        @for (t of character().transformations; track t.id) {
+          <figure>
+            <img [src]="t.image" [alt]="t.name" loading="lazy" />
+            <figcaption>{{ t.name }}<br /><small>Ki: {{ t.ki }}</small></figcaption>
+          </figure>
+        }
+      </div>
+    }
+  </section>
+</div>

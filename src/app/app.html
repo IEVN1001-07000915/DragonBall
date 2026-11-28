@@ -1,0 +1,99 @@
+@if (!online()) {
+  <div class="banner offline" role="status">
+    📡 Sin conexión: mostrando la información guardada en caché.
+  </div>
+}
+@if (updateAvailable()) {
+  <div class="banner update" role="status">
+    🔄 Hay una nueva versión de la aplicación.
+    <button (click)="reloadApp()">Actualizar</button>
+  </div>
+}
+
+<header class="top">
+  <a class="brand" href="/" (click)="goHome($event)" title="Volver al inicio">
+    <img src="logo.webp" alt="Shenron" class="logo" />
+    <h1>Dragon Ball</h1>
+  </a>
+  <input
+    type="search"
+    class="search"
+    [value]="searchTerm()"
+    (input)="onSearch($event)"
+    placeholder="Buscar personaje..."
+    autocomplete="off"
+    aria-label="Buscar personaje"
+  />
+</header>
+
+<section class="filters">
+  <select [value]="race()" (change)="setRace($event)" aria-label="Filtrar por raza">
+    <option value="">Todas las razas</option>
+    @for (r of races(); track r) {
+      <option [value]="r" [selected]="r === race()">{{ r }}</option>
+    }
+  </select>
+  <select [value]="affiliation()" (change)="setAffiliation($event)" aria-label="Filtrar por afiliación">
+    <option value="">Todas las afiliaciones</option>
+    @for (a of affiliations(); track a) {
+      <option [value]="a" [selected]="a === affiliation()">{{ a }}</option>
+    }
+  </select>
+  <button class="fav-toggle" [class.active]="onlyFavorites()" (click)="toggleOnlyFavorites()">
+    ★ Favoritos ({{ favorites().length }})
+  </button>
+  @if (hasFilters()) {
+    <button class="ghost" (click)="clearFilters()">Limpiar filtros</button>
+  }
+</section>
+
+<main>
+  @if (loading()) {
+    <div class="grid" aria-busy="true" aria-label="Cargando personajes">
+      @for (s of skeletons; track $index) {
+        <div class="skeleton">
+          <div class="sk-img"></div>
+          <div class="sk-line w60"></div>
+          <div class="sk-line w40"></div>
+          <div class="sk-line w80"></div>
+        </div>
+      }
+    </div>
+  } @else if (error()) {
+    <p class="msg error">{{ error() }}</p>
+    <div class="center"><button (click)="load()">Reintentar</button></div>
+  } @else if (filtered().length === 0) {
+    <p class="msg">
+      @if (onlyFavorites() && !searchTerm() && !race() && !affiliation()) {
+        Aún no tienes favoritos. Pulsa la estrella ☆ en un personaje.
+      } @else {
+        No se encontraron personajes con esos filtros.
+      }
+    </p>
+  } @else {
+    @if (hasFilters()) {
+      <p class="count">{{ filtered().length }} resultado(s)</p>
+    }
+    <div class="grid">
+      @for (c of visible(); track c.id) {
+        <app-character-card
+          [character]="c"
+          [favorite]="isFavorite(c)"
+          (selected)="openDetail($event)"
+          (favoriteToggled)="toggleFavorite($event)"
+        />
+      }
+    </div>
+    @if (totalPages() > 1) {
+      <nav class="pager">
+        <button (click)="goTo(-1)" [disabled]="page() <= 1">← Anterior</button>
+        <span>Página {{ page() }} de {{ totalPages() }}</span>
+        <button (click)="goTo(1)" [disabled]="page() >= totalPages()">Siguiente →</button>
+      </nav>
+    }
+  }
+</main>
+
+@if (selected(); as c) {
+  <app-character-detail [character]="c" (closed)="selected.set(null)" />
+}

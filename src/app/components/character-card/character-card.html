@@ -1,0 +1,18 @@
+<article class="card" (click)="selected.emit(character())" tabindex="0" (keydown.enter)="selected.emit(character())">
+  <button
+    class="star"
+    [class.on]="favorite()"
+    (click)="toggleFavorite($event)"
+    [attr.aria-pressed]="favorite()"
+    [attr.aria-label]="favorite() ? 'Quitar de favoritos' : 'Agregar a favoritos'"
+  >{{ favorite() ? '★' : '☆' }}</button>
+  <div class="img-wrap">
+    <img [src]="character().image" [alt]="character().name" loading="lazy" />
+  </div>
+  <div class="info">
+    <h3>{{ character().name }}</h3>
+    <span class="badge">{{ character().race }}</span>
+    <p><strong>Afiliación:</strong> {{ character().affiliation }}</p>
+    <p><strong>Ki:</strong> {{ character().ki }}</p>
+  </div>
+</article>

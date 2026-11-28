@@ -1,0 +1,40 @@
+{
+  "$schema": "./node_modules/@angular/service-worker/config/schema.json",
+  "index": "/index.html",
+  "assetGroups": [
+    {
+      "name": "app",
+      "installMode": "prefetch",
+      "resources": {
+        "files": [
+          "/favicon.ico",
+          "/index.csr.html",
+          "/index.html",
+          "/manifest.webmanifest",
+          "/*.css",
+          "/*.js"
+        ]
+      }
+    },
+    {
+      "name": "assets",
+      "installMode": "lazy",
+      "updateMode": "prefetch",
+      "resources": {
+        "files": ["/**/*.(svg|cur|jpg|jpeg|png|apng|webp|avif|gif|otf|ttf|woff|woff2)"]
+      }
+    }
+  ],
+  "dataGroups": [
+    {
+      "name": "api-dragonball",
+      "urls": ["https://dragonball-api.com/api/**"],
+      "cacheConfig": { "strategy": "freshness", "maxSize": 100, "maxAge": "1d", "timeout": "5s" }
+    },
+    {
+      "name": "imagenes-dragonball",
+      "urls": ["https://dragonball-api.com/characters/**", "https://dragonball-api.com/**/*.(png|webp|jpg|jpeg)"],
+      "cacheConfig": { "strategy": "performance", "maxSize": 200, "maxAge": "7d" }
+    }
+  ]
+}
